@@ -1,3 +1,8 @@
+---
+name: h1b-sponsor
+description: "Check H-1B sponsorship signals for US job opportunities using a local Department of Labor filing index, and report sponsorship status only for the employer matching the job description."
+---
+
 # H-1B sponsor check skill
 
 Use this plugin during `oferta` evaluations of US roles to attach a factual sponsorship signal to Block G.
